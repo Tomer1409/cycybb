@@ -1,0 +1,11 @@
+demogroup_behaviour.txt example:
+
+threats:
+- We will leak your data if you do not pay.
+- Your files will remain encrypted forever.
+payment:
+- We only accept Bitcoin.
+- Payment must be made within 72 hours.
+negotiation:
+- We can lower the price if you cooperate.
+- Delays will increase the ransom amount.
